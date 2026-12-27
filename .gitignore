@@ -1,0 +1,9 @@
+# API Keys & Secrets (कधीही GitHub वर जाऊ नयेत)
+.streamlit/secrets.toml
+.env
+
+# Python cache आणि virtual environment फाईल्स
+__pycache__/
+*.pyc
+venv/
+.venv/

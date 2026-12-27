@@ -1,0 +1,15 @@
+streamlit
+google-genai
+pydantic
+pillow
+gTTS
+numpy
+scipy
+ImageHash
+ExifRead
+c2pa-python
+
+# Optional: Uncomment for local Deep ML Forensics (Layers 7 & 9 — requires ~2GB RAM/disk)
+# easyocr
+# transformers
+# torch
